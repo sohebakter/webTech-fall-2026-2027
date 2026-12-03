@@ -30,7 +30,6 @@ function validateEmail($Email)
     return "";
 }
 
-
 function validateWebsite($Website)
 {
     if($Website == "")
